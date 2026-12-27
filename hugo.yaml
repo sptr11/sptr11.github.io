@@ -38,6 +38,9 @@ params:
   ShowBreadCrumbs: false
   ShowPostNavLinks: true
   ShowShareButtons: false
+  homeInfoParams:
+    Title: "Hi, I'm Sumit."
+    Content: "Writing about building products, working with AI, and the messy reality of shipping things."
   mainSections: ["journal", "moments"]
 
   cover:
