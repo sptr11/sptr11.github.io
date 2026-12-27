@@ -3,7 +3,9 @@ title: "Time Real Estate: Where US Working Hours Go"
 date: 2026-12-26
 draft: false
 summary: "People in the US work about 6 billion hours a week. Thinking of those hours as land on a map makes two things clear: where the time actually sits, and how little of it anyone has measured."
-tags: ["data", "work", "side-project"]
+tags: ["data", "work"]
+kind: research
+built: true
 ---
 
 People in the US work about 6 billion hours in an average week, according to the Bureau of Labor Statistics 2025 household survey. When we talk about jobs or the economy, we usually look at headcount, wages, or GDP. Those numbers are useful, but they make it hard to picture where the actual time goes.

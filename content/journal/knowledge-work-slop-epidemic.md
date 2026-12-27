@@ -2,7 +2,8 @@
 title: "What Developers Figured Out About Working With AI"
 date: 2026-03-09
 summary: "The market analysis could describe any market. The strategy could belong to any company. The PRD passes a casual read and collapses under the first real question. What can we learn from how developers work with AI?"
-tags: ["ai", "product-management", "engineering"]
+tags: ["ai", "product", "engineering"]
+kind: essay
 ---
 
 Knowledge work is facing a [slop epidemic](https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity). The market analysis could describe any market. The strategy could belong to any company. The PRD passes a casual read and collapses under the first real question.

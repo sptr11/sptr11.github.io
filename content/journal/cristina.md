@@ -3,7 +3,8 @@ title: "Cristina: A Shared Home for the Web Pages Your AI Makes"
 date: 2026-10-17
 draft: false
 summary: "AI assistants now produce reports, dashboards, and prototypes as web pages. There's no good place to put them where a team can see them. Cristina is that place."
-tags: ["product", "ai", "side-project"]
+tags: ["ai", "product"]
+kind: project
 ---
 
 AI assistants have quietly become very good at making web pages. Ask Claude to analyze a spreadsheet or sketch a feature and you often get back a polished HTML page with charts, tables, and working buttons.

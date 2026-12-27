@@ -7,6 +7,11 @@ Longer pieces of research, each with its sources. Each one has a post about what
 
 <div class="projects">
   <div class="project">
+    <h3>Time real estate</h3>
+    <p>Where US working hours go, mapped by occupation, and how little of that time anyone has measured. December 2026, 22 time studies across 830 jobs.</p>
+    <div class="project-links"><a href="https://sptr11.github.io/time-real-estate/">explore the map</a><a href="/journal/time-real-estate/">the post</a></div>
+  </div>
+  <div class="project">
     <h3>How humans and agents talk</h3>
     <p>How work moves between people and AI agents, inside one company and between companies: who is on each end, what carries the messages, who signs off, and what's still missing. October 2026, 221 sources.</p>
     <div class="project-links"><a href="/humans-and-agents/">read the report</a><a href="/journal/what-is-missing-between-companies/">the post</a></div>

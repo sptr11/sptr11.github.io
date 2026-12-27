@@ -3,7 +3,8 @@ title: "Pluck: Forms That AI Assistants Can Fill In"
 date: 2026-10-17
 draft: false
 summary: "Online forms are invisible to AI assistants, so people retype answers their assistant already knows. Pluck serves every form in a format agents can read and submit."
-tags: ["product", "ai", "side-project"]
+tags: ["ai", "agents", "product"]
+kind: project
 ---
 
 Online forms were designed for a person typing into a browser. That made sense until recently. Now many people have an AI assistant that already knows the answers: their company's details, their budget, their deadlines, the project they need help with.

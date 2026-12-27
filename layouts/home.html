@@ -1,12 +1,10 @@
 {{- define "main" }}
 {{- $pages := where site.RegularPages "Section" "in" site.Params.mainSections }}
 {{- $pages = where $pages "Params.hiddenInHomeList" "!=" true }}
-{{- $essays := 0 }}{{ $projects := 0 }}{{ $notes := 0 }}
-{{- range $pages }}
-  {{- if eq .Section "moments" }}{{ $notes = add $notes 1 }}
-  {{- else if in .Params.tags "side-project" }}{{ $projects = add $projects 1 }}
-  {{- else }}{{ $essays = add $essays 1 }}{{ end }}
-{{- end }}
+{{- $essays := len (where $pages "Params.kind" "essay") }}
+{{- $projects := len (where $pages "Params.kind" "project") }}
+{{- $research := len (where $pages "Params.kind" "research") }}
+{{- $notes := len (where $pages "Params.kind" "note") }}
 
 <div class="notebook">
   <aside class="nb-side">
@@ -18,7 +16,7 @@
       <a href="{{ "journal/" | relURL }}"><span>Essays</span><span class="nb-count">{{ printf "%02d" $essays }}</span></a>
       <a href="{{ "projects/" | relURL }}"><span>Projects</span><span class="nb-count">{{ printf "%02d" $projects }}</span></a>
       <a href="{{ "moments/" | relURL }}"><span>Notes</span><span class="nb-count">{{ printf "%02d" $notes }}</span></a>
-      <a href="{{ "research/" | relURL }}"><span>Research</span><span class="nb-count"></span></a>
+      <a href="{{ "research/" | relURL }}"><span>Research</span><span class="nb-count">{{ printf "%02d" $research }}</span></a>
       <a href="{{ "about/" | relURL }}"><span>About</span><span class="nb-count"></span></a>
     </nav>
     <span class="nb-place">San Francisco</span>
@@ -29,7 +27,7 @@
     {{- with $latest }}
     <a class="nb-cover" href="{{ .Permalink }}">
       <div class="nb-cover-text">
-        <span class="nb-cover-label">Latest · {{ .Date.Format "Jan 2, 2006" }}</span>
+        <span class="nb-cover-label">Latest {{ .Params.kind | default "essay" }} · {{ .Date.Format "Jan 2, 2006" }}</span>
         {{- $parts := split .Title ": " }}
         <span class="nb-cover-title">{{ index $parts 0 }}</span>
         {{- if gt (len $parts) 1 }}<span class="nb-cover-sub">{{ delimit (after 1 $parts) ": " }}</span>{{ end }}
@@ -52,6 +50,7 @@
       <button type="button" class="nb-chip is-on" data-filter="all" aria-pressed="true">All</button>
       <button type="button" class="nb-chip" data-filter="essay" aria-pressed="false">Essays</button>
       <button type="button" class="nb-chip" data-filter="project" aria-pressed="false">Projects</button>
+      <button type="button" class="nb-chip" data-filter="research" aria-pressed="false">Research</button>
       <button type="button" class="nb-chip" data-filter="note" aria-pressed="false">Notes</button>
     </div>
 
@@ -61,8 +60,7 @@
       <h2 class="nb-month-label">{{ .Key }}</h2>
       <div class="nb-items">
         {{- range .Pages }}
-        {{- $kind := "essay" }}
-        {{- if eq .Section "moments" }}{{ $kind = "note" }}{{ else if in .Params.tags "side-project" }}{{ $kind = "project" }}{{ end }}
+        {{- $kind := .Params.kind | default "essay" }}
         <a class="nb-item" href="{{ .Permalink }}" data-kind="{{ $kind }}">
           <span class="nb-meta"><span class="nb-kind">{{ $kind }}</span><span>{{ .ReadingTime }} min</span></span>
           <span class="nb-title">{{ .Title }}</span>
@@ -73,7 +71,8 @@
     </section>
     {{- end }}
 
-    {{- $builds := where $pages "Params.tags" "intersect" (slice "side-project") }}
+    {{- $builds := union (where $pages "Params.kind" "project") (where $pages "Params.built" true) }}
+    {{- $builds = $builds.ByDate.Reverse }}
     {{- with $builds }}
     <section class="nb-builds">
       <div class="nb-builds-head">

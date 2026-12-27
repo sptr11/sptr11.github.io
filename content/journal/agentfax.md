@@ -3,7 +3,8 @@ title: "AgentFax: Send Your Agent's Work to Someone Outside the Chat"
 date: 2026-10-17
 draft: false
 summary: "When your AI agent produces something another person needs to read or answer, there's no clean way to get it to them. AgentFax turns it into a link that both they and their assistant can use."
-tags: ["ai", "open-source", "side-project"]
+tags: ["ai", "agents", "open-source"]
+kind: project
 ---
 
 My AI agent often finishes work that someone else needs. A report for a client. A proposal that needs a yes or no. A list of questions for a supplier.

@@ -2,7 +2,8 @@
 title: "Go Visit Your Users"
 date: 2026-03-09
 summary: "Vehicle idling is a high-impact feature for us. At this facility, it's the air their coworkers breathe."
-tags: ["product", "field-visits"]
+tags: ["product"]
+kind: note
 ---
 
 Building products for physical operations is hard. We as builders don't experience our products the same way our users do. We can't.

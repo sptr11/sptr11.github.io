@@ -3,7 +3,8 @@ title: "seriousvibes: A Starter Kit for Building Apps With Coding Agents"
 date: 2026-10-17
 draft: false
 summary: "Coding agents copy the patterns in your codebase. An empty project gives them nothing to copy, so each feature gets built a different way. seriousvibes starts them with the right patterns."
-tags: ["engineering", "ai", "side-project"]
+tags: ["ai", "engineering", "open-source"]
+kind: project
 ---
 
 Coding agents are fast at producing an app and bad at keeping it consistent. Ask one for ten features and you get ten slightly different ways of doing things. One route checks permissions and the next doesn't. One page uses the brand color and the next hardcodes a hex value. By the second month, changing anything means changing it in ten places.

@@ -2,7 +2,8 @@
 title: "Pacemaker: The Planning Tool I Kept Rebuilding in Spreadsheets"
 date: 2026-03-14
 summary: "Every half, the same spreadsheet. Every half, it breaks by week 3. I finally built the thing I kept wishing existed."
-tags: ["product", "engineering", "side-project"]
+tags: ["product", "engineering"]
+kind: project
 ---
 
 Every engineering org I've worked in has the same artifact. A Google Sheet with one tab per pod, engineers down the left, weeks across the top, color-coded cells for project assignments. It gets built during planning week, looks impressive for about 48 hours, and quietly rots until someone asks "wait, is Alice actually free in week 7?" and the answer requires 20 minutes of mental math across three tabs.

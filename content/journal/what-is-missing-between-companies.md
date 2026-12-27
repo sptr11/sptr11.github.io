@@ -3,7 +3,8 @@ title: "What's Missing When Agents Work Across Companies"
 date: 2026-10-18
 draft: false
 summary: "Inside a company, agents now get logins, tool access, and approval steps. Between companies, the work still runs through people, one side sets the limits, and only payments have a standard record of who approved what."
-tags: ["ai", "agents", "research"]
+tags: ["ai", "agents"]
+kind: research
 ---
 
 More of my work now starts as a draft from an agent. A status update for a client. A reply to a supplier. A list of questions for a new vendor. More of what I receive gets read first by the other person's agent, which summarizes it, answers what it can, and flags the rest for them.

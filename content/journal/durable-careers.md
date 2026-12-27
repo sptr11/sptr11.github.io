@@ -2,7 +2,8 @@
 title: "The Most Durable Careers May Be the Widest Ones"
 date: 2026-03-21
 summary: "Single-domain expertise was a bet on patience. AI collapsed the cost of patience to near zero. Cross-domain expertise is a bet on perspective. AI hasn't touched that."
-tags: ["ai", "careers", "labor-market"]
+tags: ["ai", "work"]
+kind: essay
 ---
 
 Anthropic's recent labor study was fascinating and got me thinking about the value and place of expertise today.
