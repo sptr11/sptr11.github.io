@@ -1,3 +1,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap">
+{{- if .Params.verticalAgentsChart }}
+  {{- with resources.Get "research/vertical-ai-agents/brief.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}">
+  {{- end }}
+  {{- with resources.Get "research/vertical-ai-agents/funding.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}"></script>
+  {{- end }}
+{{- end }}

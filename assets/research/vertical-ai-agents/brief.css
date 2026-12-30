@@ -1,0 +1,124 @@
+/* Figures in the Vertical AI Agents article. */
+.post-content figure {
+  --ink: var(--primary);
+  --paper: var(--theme);
+  --rule: var(--border);
+  --muted: #615b54;
+  --mono: var(--font-mono);
+  color: var(--ink);
+  font: 16px/1.25 var(--font-sans);
+}
+.post-content figure figcaption {margin:0;padding:0;text-align:left}
+.post-content figure figcaption h2 {font-family:inherit;margin:0;font-size:21px;letter-spacing:-.035em}
+.post-content figure p {margin-bottom:0}
+.post-content figure button {font-family:inherit;cursor:pointer}
+.post-content figure a.bar, .post-content .funders a {box-shadow:none;text-decoration:none}
+.post-content .bar:hover span {text-decoration:underline;text-underline-offset:3px}
+.post-content .funding table {display:table;margin:0}
+.post-content .funding table th, .post-content .funding table td {min-width:0;white-space:normal}
+.post-content figure{border-top:2px solid;border-bottom:1px solid;margin:34px 0;padding:18px 0}
+.post-content figure figcaption{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;gap:6px;flex-wrap:wrap}
+.post-content figcaption span, .post-content figure p{color:var(--muted);font-size:14px}
+.post-content figure p{line-height:1.4;margin-top:13px}
+.post-content .bar{display:grid;grid-template-columns:210px 1fr 36px;align-items:center;text-decoration:none;font-size:16px;letter-spacing:-.02em;font-weight:550;min-height:43px;border-bottom:1px solid var(--rule);gap:16px}
+.post-content .bar b{text-align:right;font:700 17px var(--mono)}
+.post-content .bar i{position:relative;width:calc(100% * var(--n) / 78);height:7px;background:var(--c);border-radius:1px}
+.post-content .bar i:after{content:"";position:absolute;right:-7px;top:50%;transform:translateY(-50%);width:11px;height:11px;border-radius:50%;border:3px solid var(--ink);background:var(--paper)}
+.post-content .bar:hover i:after, .post-content .bar:focus-visible i:after{background:var(--c)}
+@media(max-width:640px){
+  .post-content .bar{grid-template-columns:41% 1fr 25px;min-height:51px;font-size:14px;gap:12px}
+  .post-content .bar b{font-size:16px}
+  .post-content figure{margin-block:26px}
+}
+.post-content .funding table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:16px}
+.post-content .funding th, .post-content .funding td{text-align:right;border-bottom:1px solid var(--rule);padding:10px 0 10px 6px;font-variant-numeric:tabular-nums}
+.post-content .funding th:first-child{text-align:left;width:37%;padding-left:0}
+.post-content .funding thead th{vertical-align:bottom;font-size:14px}
+.post-content .funding tbody th{font-weight:450}
+.post-content .funding tfoot{font-weight:700;border-top:1px solid var(--ink)}
+@media(max-width:540px){
+ .post-content .funding table{font-size:14px}
+ .post-content .funding thead th{font-size:12px}
+ .post-content .funding th:first-child{width:33%}
+ .post-content .funding th:nth-child(3){width:27%}
+ .post-content .funding th, .post-content .funding td{padding-left:3px}
+}
+
+.post-content .mekko{width:min(1080px,92vw);position:relative;left:50%;transform:translateX(-50%);margin:28px 0;scroll-margin:16px}
+.post-content .mekko figcaption{align-items:center;margin-bottom:8px;gap:12px}
+.post-content figure.mekko h2{font-size:24px;letter-spacing:-.04em}
+.post-content .mekko p{margin:8px 0 0;line-height:1.5}
+.post-content .measure{display:flex;border:1px solid var(--ink);border-radius:5px}
+.post-content .measure button{font-size:14px;font-weight:550;padding:8px 14px;border-radius:3px}
+.post-content .measure button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.post-content .metric-row, .post-content .role-key, .post-content .reading, .post-content .funders a{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.post-content .metric-row{margin:20px 0 16px}
+.post-content .metric-row strong{font-size:19px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.post-content .metric-row label{font-size:14px;display:flex;align-items:center;gap:7px;cursor:pointer}
+.post-content .metric-row input{margin:0;accent-color:var(--ink);width:16px;height:16px}
+.post-content .role-key{margin-bottom:13px;border-top:1px solid var(--rule);padding-top:14px;font-size:14px;gap:8px}
+.post-content .role-key div, .post-content .reading b{display:flex;align-items:center;gap:7px}
+.post-content .role-key div::before, .post-content .reading b::before{content:"";background:var(--tone);width:12px;height:12px;flex:none}
+.post-content .role-key b{font-family:var(--mono);font-size:13px}
+.post-content .mosaic, .post-content .blocks{display:flex}
+.post-content .mosaic{height:300px;margin-bottom:185px}
+.post-content .band{min-width:0;min-height:0;position:relative}
+.post-content .blocks{width:100%;height:100%;flex-direction:column}
+.post-content .block{position:relative;min-height:0;min-width:0;background:var(--tone);box-shadow:inset 0 0 0 1px var(--paper);color:white;overflow:hidden;touch-action:manipulation}
+.post-content .block span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:bold 13px var(--mono);white-space:nowrap;pointer-events:none}
+.post-content .block:hover, .post-content .block[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink);color:white}
+.post-content .block:focus-visible{outline:3px solid var(--ink);outline-offset:1px;z-index:1}
+.post-content .caption{position:absolute;top:calc(100% + 3px);right:50%;transform-origin:right center;transform:rotate(-57deg);text-align:right;white-space:nowrap;font-size:13px;letter-spacing:-.015em}
+.post-content .caption span{color:var(--muted);font:12px var(--mono)}
+@media(min-width:761px){
+ .post-content .caption span::before{content:" · "}
+ .post-content .mosaic.tight .caption{transform:rotate(-75deg)}
+ .post-content .mosaic.tight{margin-bottom:208px}
+}
+.post-content .reading{margin-top:8px;border-top:1px solid var(--ink);padding:14px 0 5px;font-size:15px;font-variant-numeric:tabular-nums}
+.post-content .reading b{letter-spacing:-.015em}
+.post-content .mekko summary{cursor:pointer;width:fit-content;line-height:1.4;padding:10px 0;font-size:14px;font-weight:550}
+.post-content .mekko summary:hover, .post-content .mekko summary:focus-visible{color:#104ea6}
+.post-content .funders{padding:4px 0 12px}
+.post-content .funders a{border-top:1px solid var(--rule);padding:9px 0;font-size:14px}
+.post-content .funders b{font-family:var(--mono)}
+.post-content .scope{border-top:1px solid var(--rule);margin-top:3px}
+.post-content .scope p{max-width:700px}
+@media(min-width:761px) and (max-width:980px){
+ .post-content .role-key{display:grid;grid-template-columns:1fr 1fr}
+ .post-content .caption{font-size:12px;transform:rotate(-67deg)}
+ .post-content .caption span{font-size:11px;margin-top:1px}
+ .post-content .mosaic{margin-bottom:181px}
+}
+@media(max-width:760px){
+ .post-content figure.mekko h2{font-size:22px}
+ .post-content .mekko figcaption{gap:14px}
+ .post-content .metric-row strong{font-size:17px}
+ .post-content .role-key{display:grid;grid-template-columns:1fr 1fr;font-size:13px;margin-bottom:16px}
+ .post-content .role-key div{gap:5px}
+ .post-content .role-key b{font-size:12px}
+ .post-content .mosaic{height:730px;flex-direction:column;margin-bottom:12px}
+ .post-content .band{display:flex;align-items:center}
+ .post-content .blocks{flex-direction:row;flex:1;min-width:0}
+ .post-content .caption{position:static;transform:none;width:112px;flex:none;text-align:left;font-size:13px;white-space:normal}
+ .post-content .caption span{display:block;font-size:11px;margin-top:2px}
+ .post-content .block span{font-size:12px}
+ .post-content .reading{font-size:14px;line-height:1.35}
+}
+@media(max-width:540px){
+ .post-content .role-key{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+ .post-content .role-key b{margin-left:auto}
+ .post-content .caption{width:93px;font-size:12px;line-height:1.05}
+ .post-content .caption span{font-size:10px;margin:0}
+ .post-content .mosaic{height:860px}
+}
+
+/* Keep the floating page control off the chart on narrow screens. */
+@media (max-width: 1270px) {
+  .top-link {display:none}
+}
+@media (max-width: 370px) {
+  .post-content .funding table {font-size:13px}
+  .post-content .funding thead th {font-size:11px}
+  .post-content .funding th:first-child {width:35%}
+}
