@@ -7,6 +7,11 @@ Longer pieces of research, each with its sources. Each one has a post about what
 
 <div class="projects">
   <div class="project">
+    <h3>Vertical AI Agents</h3>
+    <p>A map of 145 startups by industry, workflow, business model and responsibility. The funding chart covers 73 companies. December 2026.</p>
+    <div class="project-links"><a href="https://sptr11.github.io/vertical-ai-agents/">explore the map</a><a href="https://sptr11.github.io/vertical-ai-agents/brief.html">read the brief</a><a href="/journal/vertical-ai-agents/">the post</a></div>
+  </div>
+  <div class="project">
     <h3>Time real estate</h3>
     <p>Where US working hours go, mapped by occupation, and how little of that time anyone has measured. December 2026, 22 time studies across 830 jobs.</p>
     <div class="project-links"><a href="https://sptr11.github.io/time-real-estate/">explore the map</a><a href="/journal/time-real-estate/">the post</a></div>
