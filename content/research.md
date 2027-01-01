@@ -7,6 +7,11 @@ Longer pieces of research, each with its sources. Each one has a post about what
 
 <div class="projects">
   <div class="project">
+    <h3>Work and AI</h3>
+    <p>Nine essays on how AI changes the work people do, who sells the software and who keeps the gains. December 2026.</p>
+    <div class="project-links"><a href="/work-and-ai/">read the series</a><a href="/work-and-ai/figures.html">figures</a><a href="/work-and-ai/sources.html">sources</a></div>
+  </div>
+  <div class="project">
     <h3>Vertical AI Agents</h3>
     <p>A map of 145 startups by industry, workflow, business model and responsibility. The funding chart covers 73 companies. December 2026.</p>
     <div class="project-links"><a href="https://sptr11.github.io/vertical-ai-agents/">explore the map</a><a href="/journal/vertical-ai-agents/">read the brief</a><a href="/journal/vertical-ai-agents/#funding">funding chart</a></div>

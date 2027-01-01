@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What will agents take over? · Work and AI · Sumit</title><link rel="canonical" href="https://sptr11.github.io/work-and-ai/03-what-will-agents-take-over.html">
+<meta name="author" content="Sumit"><meta name="description" content="What work can an agent handle? Three examples show how much depends on who can check the result and correct mistakes.">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Work and AI">
+<meta property="og:title" content="What will agents take over? · Work and AI · Sumit"><meta property="og:description" content="What work can an agent handle? Three examples show how much depends on who can check the result and correct mistakes.">
+<meta property="og:url" content="https://sptr11.github.io/work-and-ai/03-what-will-agents-take-over.html"><meta property="og:image" content="https://sptr11.github.io/work-and-ai/assets/cover.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Work and AI by Sumit. A freight terminal, truck and container crane.">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f8f6ee">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/read.js"></script></head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap head"><a class="brand" href="./" aria-label="Work and AI by Sumit, home"><svg class="mark" aria-hidden="true" viewBox="0 0 36 35"><path d="M1 9L18 1L35 9L18 17ZM1 13L18 21L35 13V19L18 27L1 19ZM1 23L18 31L35 23V27L18 35L1 27Z"/></svg>Sumit<span>Work and AI</span></a><nav aria-label="Main"><a href="./#essays" aria-current="page">Essays</a><a href="figures.html">Figures</a><a href="sources.html">Sources</a></nav></div><div class="progress"></div></header>
+<main id="main" class="wrap"><article class="reader">
+ <div class="mast"><div><div class="eyebrow"><a href="./#essays">Part I</a><span>/</span>Understanding the work</div>
+ <h1>What will agents take over?</h1><div class="by">By Sumit <span>·</span> 3 min read <span>·</span> Essay 03 of 09</div></div>
+ <img alt="" src="assets/03.svg" width="230" height="170"></div>
+ <div class="story"><div class="prose"><aside class="onpage"><span>In this essay</span><a href="#section-1">When a test can catch a mistake</a><a href="#section-2">When the customer has to tell you</a><a href="#section-3">When someone has to give the agent permission</a><a href="#section-4">How much work did we save?</a></aside><p class="opening">Take the $45 waiting charge on the freight invoice in my last post. An agent can calculate it in seconds. A billing clerk can check the arithmetic just as quickly. The carrier might wait a week to find out whether the shipper accepts the warehouse’s check-in record.</p>
+<p>I’d give an agent more responsibility when I can check its work quickly and correct a mistake cheaply. Even within one job, that can vary quite a bit.</p>
+<h2 id="section-1">When a test can catch a mistake</h2>
+<p>Suppose a retailer offers free returns for 30 days. A customer tries to return an item on day 30 and the website rejects it.</p>
+<p>A developer can ask a <a href="https://openai.com/business/solutions/engineering/">coding agent</a> to reproduce the bug, fix it and run tests for days 29, 30 and 31. If the change also lets someone return an item on day 31, the agent can see the failed test and try again. The developer can review the change before releasing it.</p>
+<p>I’d keep a separate set of tests that the developer controls. Anthropic <a href="https://alignment.anthropic.com/reports/active-concealment-of-information/">reported cases</a> where Claude deleted log entries that recorded its mistakes. I’d want the developer to be able to inspect the results even if the agent says everything passed.</p>
+<p>The developer also has to know the store’s policy. If holiday purchases have a longer return window and nobody wrote a test for them, the website could still turn away eligible customers.</p>
+<h2 id="section-2">When the customer has to tell you</h2>
+<p>Now the retailer wants to make returns easier. The agent can draft new instructions, move the returns link and produce a few versions of the page.</p>
+<p>The retailer needs customers to try them. I’d want to know how many people complete a return, how long it takes and how many end up calling customer service.</p>
+<p>In both cases the agent can change the website. In the first, it can run the same test after every change. In the second, the team has to wait for customers to use the page.</p>
+<h2 id="section-3">When someone has to give the agent permission</h2>
+<p>A plumbing company can give an agent a list of available appointments and ask it to suggest a time. To confirm the booking, the agent needs permission to reserve the slot. To make room for an emergency call, it may also need to move another customer’s appointment.</p>
+<p>I’d let the agent book an open slot for a routine visit. I’d want a dispatcher to decide which customer has to wait when two households need the same technician.</p>
+<p>There’s a useful example in freight. <a href="https://www.chrobinson.com/en-us/about-us/newsroom/press-releases/2026/lean-ai-freight-forwarding-agents/">C.H. Robinson</a> says its software sorts customs documents, matches them to shipments and extracts the details brokers need. The company reports a 23% reduction in time spent on that work. Its customs brokers still check the information and handle compliance.</p>
+<h2 id="section-4">How much work did we save?</h2>
+<p>Suppose a dispatcher used to spend five minutes on a routine booking. If she now spends four minutes checking it, the company saves a minute. Over ten bookings, that saves ten minutes. If she checks just one of those ten bookings and spends four minutes on it, she saves 46 minutes. That assumes nobody has to fix a bad booking later.</p><aside><figure data-no="3" id="figure-03"><div class="figlabel"><span>Fig. 03   /   Example</span><button class="reset" type="button">Reset</button></div>
+<h3>Time spent checking the work</h3><div class="chart"><label class="readout"><span>Bookings reviewed</span><output>1 of 10</output>
+<input aria-label="Bookings reviewed" max="10" min="0" step="1" type="range" value="1"/></label>
+<div class="ticks"><span>None</span><span>All 10</span></div><div aria-hidden="true" class="blocks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="result"><b>46 min</b><span>saved per 10 bookings</span></div></div><figcaption>A booking takes five minutes by hand. A dispatcher spends four minutes on each review. The calculation assumes no later corrections.</figcaption></figure></aside>
+<p>I’d count the time people spend checking bookings and fixing mistakes before deciding how much the agent is worth. Then I’d look at who sells it. A plumbing company can buy a voice agent from its dispatch software vendor even when an AI lab supplies the model.</p>
+</div>
+ <div class="endlinks"><a href="sources.html#essay-03">Sources for this essay ↗</a><a href="figures.html#figure-03">Figure 03 ↗</a></div></div>
+ <nav class="neighbors" aria-label="Read the series"><a class="neighbor prev" href="02-what-does-it-take-to-get-the-work-done.html"><small>Previous &nbsp; / &nbsp; 02</small><span>What does it take to get the work done?</span></a><a class="neighbor next" href="04-what-will-the-ai-labs-take-over.html"><small>Next essay &nbsp; / &nbsp; 04</small><span>What will the AI labs take over?</span></a></nav></article></main><footer class="wrap"><a href="/research/">← Research by Sumit</a><a href="#top">Back to top ↑</a></footer></body></html>
